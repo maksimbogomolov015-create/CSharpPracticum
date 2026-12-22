@@ -27,10 +27,10 @@ git log --graph --oneline --all
 ## Task 35 — Branches & PR
 
 ### PR link
-https://github.com/OstrieKozerki/CSharpPracticum/pull/1
+https://github.com/maksimbogomolov015-create/CSharpPracticum/pull/1
 
 ### Rebase result
-a80cb3d Merge pull request #1 from OstrieKozerki/feature/task-35
+a80cb3d Merge pull request #1 from maksimbogomolov015-create/feature/task-35
 e8c6a4d docs: task 35 - remove conflict readme artifact
 3873bb8 docs: task 35 - add readme in repository root
 e534607 feat: tasks 16-34 - level 2 implementations
@@ -92,14 +92,14 @@ git show v1.0.0
 
 ### Output (git show v1.0.0)
 tag v1.0.0
-Tagger: OstrieKozerki <kotya@example.com>
+Tagger: maksimbogomolov015-create <maksimbogomolov015@gmail.com>
 Date:   Mon Dec 21 20:36:09 2026 +0300
 
 Release v1.0.0
 
 commit a04c5bc4d558d2b92b2031a0fb646f9b1fd22d4b (HEAD -> main, tag: v1.0.0, ...)
 Merge: dad6fa2 8bb001a
-Author: OstrieKozerki <kotya@example.com>
+Author: maksimbogomolov015-create <maksimbogomolov015@gmail.com>
 Date:   Mon Dec 21 20:06:48 2026 +0300
 
     chore: merge feature/rebase-demo into main
