@@ -1,31 +1,31 @@
 # Практикум по C# (50 заданий)
 
 Консольное приложение .NET 8 с единой точкой входа и многоуровневым меню для запуска всех 50 заданий практикума.
+КАК ЗАПУСТИТЬ
 
+dotnet run --project CSharpPracticum
 
-```
+---
 
-## Структура проекта
-
-```text
+структура проекта
 CSharpPracticum/
-├─ Program.cs              // точка входа, запуск меню
-├─ Menu/
-│  ├─ MenuRunner.cs        // главное меню и регистрация всех 50 заданий
-│  └─ LevelMenu.cs         // меню уровня и вывод описания/требований
-├─ Tasks/
-│  ├─ Level1/              // Task01..Task15
-│  ├─ Level2/              // Task16..Task35
-│  └─ Level3/              // Task36..Task50
-├─ Common/
-│  ├─ ITask.cs             // обязательный контракт задания
-│  ├─ TaskInfoAttribute.cs // атрибут с метаданными
-│  └─ ConsoleHelper.cs     // безопасный ввод и форматирование
+├─ CSharpPracticum.slnx
 ├─ .gitignore
 ├─ .editorconfig
-├─ git-notes.md
-└─ README.md
-```
+└─ CSharpPracticum/
+   ├─ CSharpPracticum.csproj
+   ├─ Program.cs
+   ├─ Common/
+   │  ├─ ConsoleHelper.cs
+   │  ├─ ITask.cs
+   │  └─ TaskInfoAttribute.cs
+   ├─ Menu/
+   │  ├─ LevelMenu.cs
+   │  └─ MenuRunner.cs
+   └─ Tasks/
+      ├─ Level1/
+      ├─ Level2/
+      └─ Level3/
 
 ## Статус заданий
 
