@@ -1,0 +1,17 @@
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.exe
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.deps.json
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.runtimeconfig.json
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.runtimeconfig.dev.json
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.dll
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\bin\Debug\net10.0\CSharpPracticum.pdb
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.AssemblyInfoInputs.cache
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.AssemblyInfo.cs
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.csproj.CoreCompileInputs.cache
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.dll
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\refint\CSharpPracticum.dll
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.pdb
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.genruntimeconfig.cache
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\ref\CSharpPracticum.dll
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPr.960782D0.Up2Date
+C:\Users\kotya\source\repos\CSharpPracticum\CSharpPracticum\obj\Debug\net10.0\CSharpPracticum.sourcelink.json
