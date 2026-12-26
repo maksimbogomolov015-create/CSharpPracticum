@@ -1,0 +1,15 @@
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\bin\Debug\WorkshopAttendance.exe.config
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\bin\Debug\WorkshopAttendance.exe
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\bin\Debug\WorkshopAttendance.pdb
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance.csproj.AssemblyReference.cache
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\LoginWindow.baml
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\MainWindow.baml
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\App.baml
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\LoginWindow.g.cs
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\MainWindow.g.cs
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\App.g.cs
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance_MarkupCompile.cache
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance.g.resources
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance.csproj.CoreCompileInputs.cache
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance.exe
+C:\Users\maksi\Desktop\Новая папка (3)\WorkshopAttendance\obj\Debug\WorkshopAttendance.pdb
